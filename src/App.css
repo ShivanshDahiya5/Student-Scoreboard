@@ -1,0 +1,27 @@
+@media print {
+  body {
+    background: white;
+  }
+
+  button,
+  input {
+    display: none;
+  }
+
+  .no-print {
+    display: none;
+  }
+
+  table {
+    border: 1px solid black;
+  }
+
+  th, td {
+    border: 1px solid black;
+    padding: 8px;
+  }
+
+  h1 {
+    text-align: center;
+  }
+}
